@@ -1,0 +1,5 @@
+.github
+.gitignore
+docker-compose.yaml
+go-server
+README.md
